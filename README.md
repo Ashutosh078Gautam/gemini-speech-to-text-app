@@ -1,6 +1,10 @@
-# Procucev Speech to Text
+# Gemini Speech to Text
 
 An MVP for the low-latency multilingual browser transcription, a relational transcription history, and CRUD operations from a single dashboard.
+
+## Live Project
+
+https://gemini-speech-to-text-app.onrender.com/
 
 ## Run locally
 
