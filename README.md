@@ -1,6 +1,6 @@
 # Procucev Speech to Text
 
-An MVP for the Procucev AI Tech Hiring Assignment. It provides low-latency multilingual browser transcription, a relational transcription history, and CRUD operations from a single dashboard.
+An MVP for the low-latency multilingual browser transcription, a relational transcription history, and CRUD operations from a single dashboard.
 
 ## Run locally
 
